@@ -1,0 +1,5 @@
+{
+  "name": "DentAI - Advanced Dental Diagnostics",
+  "description": "AI-powered dental health analysis platform using Gemini 2.5 Flash. Upload specific dental imagery for instant matrix analysis, health scoring, and personalized hygiene roadmaps.",
+  "requestFramePermissions": []
+}
